@@ -1,0 +1,151 @@
+.Theme {
+  display: flex;
+  width: 200px;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 230px;
+}
+#big-box {
+  margin-top: 250px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+h1 {
+  text-align: center;
+  margin-top: 100px;
+}
+a {
+  text-decoration: none;
+  font-size: 25px;
+}
+.main-things {
+  display: flex;
+  position: fixed;
+  margin-top: -40px;
+  margin-left: 400px;
+  justify-content: space-around;
+}
+.main-img {
+  width: 20vw;
+  margin-left: 20px;
+  margin-top: -20px;
+}
+.double-a {
+  justify-content: center;
+  display: flex;
+  padding: 20px;
+  height: 18px;
+  margin-top: -20px;
+  gap: 20px;
+  width: 16vw;
+  border-radius: 40px;
+
+  box-shadow: 0 10px 25px -5px rgba(116, 72, 187, 0.12);
+  border: 1px solid black;
+  margin-top: 110px;
+  margin-left: 30px;
+}
+.main-img2 {
+  position: relative;
+  right: 20px;
+  margin-top: 400px;
+  width: 50vw;
+}
+
+.bad-style {
+  position: relative;
+  top: -900px;
+  margin-left: 1000px;
+
+  transition: transform 5s ease-in-out;
+}
+.bad-style {
+  transform: translateX(-30px);
+}
+.paragraf {
+  position: relative;
+  top: -800px;
+  margin-left: 600px;
+}
+footer {
+   position: relative;
+   top: 10px;
+  background: #ba98fa;
+  color: #ccc;
+  padding: 45px 20px;
+  font-family: sans-serif;
+}
+.grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+
+  gap: 20px;
+}
+h4 {
+  color: #fff;
+  margin: 0 0 10px;
+}
+a {
+  color: #4e3f3f;
+  text-decoration: none;
+  display: block;
+  margin: 6px 0;
+  font-size: 14px;
+}
+a:hover {
+  color: #b92f2f;
+}
+.bottom {
+  max-width: 1100px;
+  margin: 25px auto 0;
+  padding-top: 15px;
+  border-top: 1px solid #1a1616;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+ .call-box {
+      max-width: 450px;
+      margin: 40px auto;
+      padding: 30px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      font-family: sans-serif;
+      text-align: center;
+    }
+    .call-box h2 {
+      margin: 0 0 10px;
+      color: #222;
+    }
+    .call-box p {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .call-box input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+    .call-box button {
+      width: 100%;
+      padding: 14px;
+      background: #141414;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .call-box button:hover {
+      background: #333;
+    }
